@@ -56,6 +56,8 @@
 
         .logo {
             height: 40px;
+            /* Maintain aspect ratio */
+            width: auto;
         }
 
         .nav-links {
@@ -540,7 +542,7 @@
         </div>
         <nav class="navbar">
             <img
-                src="https://www.hilton.com/assets/brands/logo-icons/Hilton_Logo_Blue_Black_NoBox_360x100.png"
+                src="https://static.vecteezy.com/system/resources/previews/034/782/482/non_2x/sunshine-logo-a-doodle-hand-drawn-style-logo-of-sun-with-yellow-abstract-spiral-shape-icon-on-blue-background-vector.jpg"
                 alt="Sunshine Logo"
                 class="logo"
             />
@@ -631,4 +633,313 @@
                 </div>
             </div>
             <div class="feature-card">
-                <div class
+                <div class="feature-img">
+                    <img
+                        src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Spa"
+                    />
+                </div>
+                <div class="feature-content">
+                    <h3>Relaxing Spa</h3>
+                    <p>Rejuvenate your senses with our signature spa treatments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Rooms Section -->
+    <section class="rooms">
+        <div class="section-title">
+            <h2>Featured Rooms</h2>
+            <p>Discover our exceptional accommodations</p>
+        </div>
+        <div class="rooms-grid">
+            <div class="room-card">
+                <div class="room-img">
+                    <img
+                        src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Standard Room"
+                    />
+                </div>
+                <div class="room-content">
+                    <h3>King Guest Room</h3>
+                    <p>Comfortable and stylish room with all essential amenities.</p>
+                    <div class="room-price">₹16,500 / night</div>
+                    <a href="#" class="book-now">Book Now</a>
+                </div>
+            </div>
+            <div class="room-card">
+                <div class="room-img">
+                    <img
+                        src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Deluxe Room"
+                    />
+                </div>
+                <div class="room-content">
+                    <h3>Deluxe Suite</h3>
+                    <p>Spacious room with premium amenities and stunning views.</p>
+                    <div class="room-price">₹24,500 / night</div>
+                    <a href="#" class="book-now">Book Now</a>
+                </div>
+            </div>
+            <div class="room-card">
+                <div class="room-img">
+                    <img
+                        src="https://images.unsplash.com/photo-1584134965530-7d5006dd7e2a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Executive Suite"
+                    />
+                </div>
+                <div class="room-content">
+                    <h3>Executive Suite</h3>
+                    <p>Luxurious suite with separate living area and exclusive benefits.</p>
+                    <div class="room-price">₹41,000 / night</div>
+                    <a href="#" class="book-now">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>About Sunshine</h3>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press Room</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                    <li><a href="#">Site Map</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Connect With Us</h3>
+                <p>Stay updated with our latest offers and news</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Subscribe</h3>
+                <p>Get exclusive offers and updates delivered to your inbox</p>
+                <form>
+                    <input
+                        type="email"
+                        placeholder="Your Email"
+                        style="padding: 10px; width: 100%; margin-bottom: 10px; border-radius: 4px; border: none;"
+                    />
+                    <button
+                        type="submit"
+                        style="padding: 10px 15px; background-color: var(--hilton-blue); color: white; border: none; border-radius: 4px; cursor: pointer; width: 100%;"
+                    >
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2025 Sunshine Hotels and Resorts. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeLogin">&times;</span>
+            <h2 class="modal-title">Sign In</h2>
+            <form class="modal-form" id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Email</label>
+                    <input type="email" id="loginEmail" required />
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword">Password</label>
+                    <input type="password" id="loginPassword" required />
+                </div>
+                <button type="submit" class="modal-btn">Sign In</button>
+            </form>
+            <div class="form-footer">
+                <p>
+                    Don't have an account?
+                    <a id="switchToSignup">Sign Up</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeSignup">&times;</span>
+            <h2 class="modal-title">Create Account</h2>
+            <form class="modal-form" id="signupForm">
+                <div class="form-group">
+                    <label for="signupName">Full Name</label>
+                    <input type="text" id="signupName" required />
+                </div>
+                <div class="form-group">
+                    <label for="signupEmail">Email</label>
+                    <input type="email" id="signupEmail" required />
+                </div>
+                <div class="form-group">
+                    <label for="signupPassword">Password</label>
+                    <input type="password" id="signupPassword" required />
+                </div>
+                <div class="form-group">
+                    <label for="signupConfirm">Confirm Password</label>
+                    <input type="password" id="signupConfirm" required />
+                </div>
+                <button type="submit" class="modal-btn">Create Account</button>
+            </form>
+            <div class="form-footer">
+                <p>
+                    Already have an account?
+                    <a id="switchToLogin">Sign In</a>
+                </p>
+            </div>
+        </div>
+    </div>
+    <script>
+        // DOM Elements
+        const loginBtn = document.getElementById('loginBtn');
+        const signupBtn = document.getElementById('signupBtn');
+        const loginModal = document.getElementById('loginModal');
+        const signupModal = document.getElementById('signupModal');
+        const closeLogin = document.getElementById('closeLogin');
+        const closeSignup = document.getElementById('closeSignup');
+        const switchToSignup = document.getElementById('switchToSignup');
+        const switchToLogin = document.getElementById('switchToLogin');
+        const loginForm = document.getElementById('loginForm');
+        const signupForm = document.getElementById('signupForm');
+        const authButtons = document.getElementById('authButtons');
+        const userInfo = document.getElementById('userInfo');
+        const userName = document.getElementById('userName');
+        const logoutBtn = document.getElementById('logoutBtn');
+        // Set default check-in to today and check-out to tomorrow
+        document.addEventListener('DOMContentLoaded', function () {
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+
+            const formatDate = (date) => {
+                return date.toISOString().split('T')[0];
+            };
+
+            document.getElementById('check-in').value = formatDate(today);
+            document.getElementById('check-out').value = formatDate(tomorrow);
+
+            // Simple form validation
+            document.querySelector('.booking-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                const destination = document.getElementById('destination').value;
+                if (!destination) {
+                    alert('Please enter a destination');
+                    return;
+                }
+                alert(`Searching for Hilton hotels in ${destination}`);
+            });
+            // Check if user is logged in
+            checkLoginStatus();
+        });
+        // Modal Event Listeners
+        loginBtn.addEventListener('click', () => (loginModal.style.display = 'flex'));
+        signupBtn.addEventListener('click', () => (signupModal.style.display = 'flex'));
+        closeLogin.addEventListener('click', () => (loginModal.style.display = 'none'));
+        closeSignup.addEventListener('click', () => (signupModal.style.display = 'none'));
+        switchToSignup.addEventListener('click', () => {
+            loginModal.style.display = 'none';
+            signupModal.style.display = 'flex';
+        });
+        switchToLogin.addEventListener('click', () => {
+            signupModal.style.display = 'none';
+            loginModal.style.display = 'flex';
+        });
+        // Close modal when clicking outside
+        window.addEventListener('click', (e) => {
+            if (e.target === loginModal) loginModal.style.display = 'none';
+            if (e.target === signupModal) signupModal.style.display = 'none';
+        });
+        // Login Form Submission
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+
+            // Get users from localStorage
+            const users = JSON.parse(localStorage.getItem('hiltonUsers')) || [];
+
+            // Check if user exists
+            const user = users.find((u) => u.email === email && u.password === password);
+
+            if (user) {
+                // Login successful
+                localStorage.setItem('hiltonCurrentUser', JSON.stringify(user));
+                loginModal.style.display = 'none';
+                checkLoginStatus();
+                alert('Login successful! Welcome back, ' + user.name);
+            } else {
+                alert('Invalid email or password. Please try again.');
+            }
+        });
+        // Signup Form Submission
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('signupName').value;
+            const email = document.getElementById('signupEmail').value;
+            const password = document.getElementById('signupPassword').value;
+            const confirm = document.getElementById('signupConfirm').value;
+
+            // Validate passwords match
+            if (password !== confirm) {
+                alert('Passwords do not match. Please try again.');
+                return;
+            }
+
+            // Get users from localStorage
+            const users = JSON.parse(localStorage.getItem('hiltonUsers')) || [];
+
+            // Check if user already exists
+            if (users.some((u) => u.email === email)) {
+                alert('An account with this email already exists. Please log in.');
+                return;
+            }
+
+            // Create new user
+            const newUser = { name, email, password };
+            users.push(newUser);
+            localStorage.setItem('hiltonUsers', JSON.stringify(users));
+            localStorage.setItem('hiltonCurrentUser', JSON.stringify(newUser));
+
+            signupModal.style.display = 'none';
+            checkLoginStatus();
+            alert('Account created successfully! Welcome to Hilton, ' + name);
+        });
+        // Logout Functionality
+        logoutBtn.addEventListener('click', () => {
+            localStorage.removeItem('hiltonCurrentUser');
+            checkLoginStatus();
+            alert('You have been logged out successfully.');
+        });
+        // Check Login Status
+        function checkLoginStatus() {
+            const currentUser = JSON.parse(localStorage.getItem('hiltonCurrentUser'));
+
+            if (currentUser) {
+                authButtons.style.display = 'none';
+                userInfo.style.display = 'flex';
+                userName.textContent = currentUser.name;
+            } else {
+                authButtons.style.display = 'block';
+                userInfo.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>
